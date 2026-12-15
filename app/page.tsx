@@ -608,7 +608,6 @@ export default function LandingPage() {
                     ["Gold Coast", "https://kansaikarategoldcoast.com.au"],
                     ["Tarragindi", "https://kansaikaratetarragindi.com.au"],
                     ["Sumner Park / Springfield", "https://www.kansaikarate.com.au"],
-                    ["Clayfield", "https://www.karateclayfield.com"],
                   ].map(([label, href]) => (
                     <a
                       key={href}

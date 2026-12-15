@@ -152,4 +152,3 @@ This matches the original 2024 site offer. **Confirm with Sensei Allan** whether
 - Gold Coast (Upper Coomera): https://kansaikarategoldcoast.com.au
 - Tarragindi: https://kansaikaratetarragindi.com.au
 - Sumner Park / Springfield / Moggill: https://www.kansaikarate.com.au
-- Clayfield: https://www.karateclayfield.com
